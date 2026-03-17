@@ -1,0 +1,5 @@
+{
+  "name": "AQ-Manager",
+  "description": "Sistema gestionale integrato per la Direzione Lavori con supporto AI Gemini per automazione documentale e gestione contabile.",
+  "requestFramePermissions": []
+}
